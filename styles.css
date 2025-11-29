@@ -1,0 +1,91 @@
+:root{
+  --bg:#f5f7fb;
+  --card:#fff;
+  --accent:#2a4bd7;
+  --muted:#6b7280;
+  --radius:12px;
+  --shadow:0 10px 30px rgba(12,20,50,0.06);
+  font-family:"Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:#0f1724;
+}
+
+.header{
+  text-align:center;
+  padding:20px;
+  background:var(--accent);
+  color:#fff;
+}
+
+.container{
+  max-width:900px;
+  margin:20px auto;
+  padding:10px;
+}
+
+.image-section{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.skeleton-img{
+  max-width:300px;
+  width:100%;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+
+.question{
+  background:var(--card);
+  padding:15px;
+  margin-bottom:15px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+
+.choice{
+  display:block;
+  padding:10px;
+  margin-bottom:6px;
+  border-radius:var(--radius);
+  border:1px solid rgba(0,0,0,0.1);
+  background:#f3f6ff;
+  cursor:pointer;
+}
+
+.choice.correct{
+  background:#e6fbef;
+  border-color:green;
+}
+
+.choice.wrong{
+  background:#fff0f0;
+  border-color:#d24b4b;
+}
+
+button{
+  padding:12px 20px;
+  margin:10px auto;
+  display:block;
+  font-size:16px;
+  border:none;
+  border-radius:var(--radius);
+  background:var(--accent);
+  color:#fff;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#1f37b3;
+}
+
+#resultat{
+  font-weight:bold;
+  font-size:18px;
+  text-align:center;
+  margin-top:12px;
+}
